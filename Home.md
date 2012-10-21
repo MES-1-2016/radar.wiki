@@ -6,6 +6,6 @@ Backlog de funcionalidades (em alto nível):
 * Informações extras no gráfico (ex: gênero etc).
 * Filtros temáticos.
 * Blog de análises ad hoc.
-* [Descobrir minha semelhança com os partidos][minha-semelhanca]. 
+* [Descobrir minha semelhança com os partidos](minha-semelhanca). 
 
 Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues aqui no github. Uma issue deve ser uma tarefa fazível em poucos dias e que corresponda a poucos commits.

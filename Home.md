@@ -1,1 +1,11 @@
-Welcome to the radar_parlamentar wiki!
+Bem vindo ao Radar Parlamentar.
+
+Backlog de funcionalidades (em alto nível):
+
+* Relação das proximidades entre partidos com cargos no executivo.
+* Informações extras no gráfico (ex: gênero etc).
+* Filtros temáticos.
+* Blog de análises ad hoc.
+* [Descobrir minha semelhança com os partidos][minha-semelhanca]. 
+
+Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues aqui no github. Uma issue deve ser uma tarefa fazível em poucos dias e que corresponda a poucos commits.

@@ -9,3 +9,8 @@ Backlog de funcionalidades (em alto nível):
 * [Descobrir minha semelhança com os partidos](wiki/minha-semelhanca). 
 
 Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues aqui no github. Uma issue deve ser uma tarefa fazível em poucos dias e que corresponda a poucos commits.
+
+Outras ideias que precisam ser debatidas/refinadas:
+
+* [Orientação do governo na votação](wiki/orientacao-governo). 
+

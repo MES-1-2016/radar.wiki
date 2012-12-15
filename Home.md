@@ -19,5 +19,3 @@ Outras ideias que precisam ser debatidas/refinadas:
 ## Aprendizados
 
 * [Usando o plugin do Eclipse (PyDev)](wiki/pydev).
-* [Lidando com caminhos para recursos](wiki/lidando-com-recursos).
-

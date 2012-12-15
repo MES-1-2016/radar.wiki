@@ -1,5 +1,7 @@
 Bem vindo ao Radar Parlamentar.
 
+## Funcionalidades
+
 Backlog de funcionalidades (em alto nível):
 
 * Relação das proximidades entre partidos com cargos no executivo.
@@ -13,4 +15,9 @@ Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar i
 Outras ideias que precisam ser debatidas/refinadas:
 
 * [Orientação do governo na votação](wiki/orientacao-governo). 
+
+## Aprendizados
+
+* [Usando o plugin do Eclipse (PyDev)](wiki/pydev).
+* [Lidando com caminhos para recursos](wiki/caminhos-recursos).
 

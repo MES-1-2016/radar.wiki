@@ -4,7 +4,7 @@ Bem vindo ao Radar Parlamentar.
 
 Backlog de funcionalidades (em alto nível):
 
-* Relação das proximidades entre partidos com cargos no executivo.
+* [Relação das proximidades entre partidos com cargos no executivo](wiki/cargos-executivos).
 * [Informações extras no gráfico](wiki/info-extras) (ex: gênero etc).
 * [Filtros temáticos.](wiki/filtros-tematicos)
 * [Blog de análises ad hoc](wiki/blog).

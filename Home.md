@@ -5,7 +5,7 @@ Bem vindo ao Radar Parlamentar.
 Backlog de funcionalidades (em alto nível):
 
 * Relação das proximidades entre partidos com cargos no executivo.
-* Informações extras no gráfico (ex: gênero etc).
+* [Informações extras no gráfico](wiki/info-extras) (ex: gênero etc).
 * [Filtros temáticos.](wiki/filtros-tematicos)
 * Blog de análises ad hoc.
 * [Descobrir minha semelhança com os partidos](wiki/minha-semelhanca). 

@@ -7,7 +7,7 @@ Backlog de funcionalidades (em alto nível):
 * Relação das proximidades entre partidos com cargos no executivo.
 * [Informações extras no gráfico](wiki/info-extras) (ex: gênero etc).
 * [Filtros temáticos.](wiki/filtros-tematicos)
-* Blog de análises ad hoc.
+* [Blog de análises ad hoc](wiki/blog).
 * [Descobrir minha semelhança com os partidos](wiki/minha-semelhanca). 
 
 Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues aqui no github. Uma issue deve ser uma tarefa fazível em poucos dias e que corresponda a poucos commits.

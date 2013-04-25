@@ -21,3 +21,8 @@ Outras ideias que precisam ser debatidas/refinadas:
 
 * [Usando o plugin do Eclipse (PyDev)](wiki/pydev).
 * [Acessando recursos](wiki/acessando-recursos)
+
+## Ponteiros
+
+* [os.path.join()](http://docs.python.org/2/library/os.path.html#os.path.join)
+* [Tudo Sobre Pythone Unicode](http://www.python.org.br/wiki/TudoSobrePythoneUnicode)

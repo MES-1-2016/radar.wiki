@@ -20,12 +20,7 @@ Outras ideias que precisam ser debatidas/refinadas:
 
 ## Issues mais simples, recomendadas para iniciantes no projeto:
 
-#145
-#142
-#135
-#119
-#117
-#46
+==#145, #142, #135, #119, #117, #46==
 
 ## Aprendizados
 

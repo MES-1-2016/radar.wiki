@@ -14,7 +14,7 @@ Backlog de funcionalidades (em alto nível):
 
 Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues aqui no github. Uma issue deve ser uma tarefa fazível em poucos dias e que corresponda a poucos commits.
 
-Outras ideias que precisam ser debatidas/refinadas:
+Outras ideias que precisam ser debatidas/refinadas
 
 * [Orientação do governo na votação](wiki/orientacao-governo). 
 

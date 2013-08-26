@@ -10,6 +10,7 @@ Backlog de funcionalidades (em alto nível):
 * [Blog de análises ad hoc](wiki/blog).
 * [Descobrir minha semelhança com os partidos](wiki/minha-semelhanca). 
 * [Visualizar parlamentares individualmente no gráfico](wiki/esferas-parlamentares)
+* [Importação automática de novas votações](wiki/importacao-automatica-novas-votacoes)
 
 Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues aqui no github. Uma issue deve ser uma tarefa fazível em poucos dias e que corresponda a poucos commits.
 

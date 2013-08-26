@@ -18,6 +18,15 @@ Outras ideias que precisam ser debatidas/refinadas:
 
 * [Orientação do governo na votação](wiki/orientacao-governo). 
 
+## Issues mais simples, recomendadas para iniciantes no projeto:
+
+#145
+#142
+#135
+#119
+#117
+#46
+
 ## Aprendizados
 
 * [Usando o plugin do Eclipse (PyDev)](wiki/pydev).

@@ -18,7 +18,9 @@ Outras ideias que precisam ser debatidas/refinadas
 
 * [Orientação do governo na votação](wiki/orientacao-governo). 
 
-## Issues mais simples, recomendadas para iniciantes no projeto:
+## Issues mais simples
+
+Recomendadas para iniciantes no projeto.
 
 * [#145](https://github.com/leonardofl/radar_parlamentar/issues/145)
 * [#142](https://github.com/leonardofl/radar_parlamentar/issues/142)

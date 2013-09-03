@@ -1,4 +1,4 @@
-## Ubuntu ##
+### Ubuntu ###
 
 * `pip install MySQL-python` gera **EnvironmentError: mysql_config not found**
 
@@ -13,4 +13,4 @@
 
     Como resolver: instalar MySQL Server: `apt-get install mysql-server`
 
-## Arch Linux ##
+### Arch Linux ###

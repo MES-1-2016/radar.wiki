@@ -9,8 +9,4 @@
 
     Como resolver: `apt-get install libfreetype6-dev libpng-dev` ([stackoverflow](http://stackoverflow.com/questions/8359383/error-while-installing-matplotlib))
 
-* `python manage.py runserver` gera **_mysql_exceptions.OperationalError: (2002, "Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)")**
-
-    Como resolver: instalar MySQL Server: `apt-get install mysql-server`
-
 ### Arch Linux ###

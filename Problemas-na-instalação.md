@@ -11,6 +11,8 @@
 
 * `pip install matplotlib` gera **erro com dependências**
 
-    Como resolver: `apt-get install libfreetype6-dev libpng-dev` ([stackoverflow](http://stackoverflow.com/questions/8359383/error-while-installing-matplotlib))
+    Como resolver: `apt-get install libfreetype6-dev libpng-dev; pip install numpy` ([stackoverflow](http://stackoverflow.com/questions/8359383/error-while-installing-matplotlib))
+
+                   
 
 ### Arch Linux ###

@@ -22,8 +22,6 @@ Outras ideias que precisam ser debatidas/refinadas
 
 Recomendadas para iniciantes no projeto.
 
-* [#145](https://github.com/leonardofl/radar_parlamentar/issues/145)
-* [#142](https://github.com/leonardofl/radar_parlamentar/issues/142)
 * [#135](https://github.com/leonardofl/radar_parlamentar/issues/135)
 * [#119](https://github.com/leonardofl/radar_parlamentar/issues/119)
 * [#117](https://github.com/leonardofl/radar_parlamentar/issues/117)

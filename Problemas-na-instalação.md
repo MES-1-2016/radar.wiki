@@ -13,6 +13,9 @@
 
     Como resolver: `apt-get install libfreetype6-dev libpng-dev` ([stackoverflow](http://stackoverflow.com/questions/8359383/error-while-installing-matplotlib)) e ainda `pip install numpy`
 
-                   
+* `pip install matplotlib` gera **gcc: error trying to exec 'cc1plus': execvp: No such file or directory**
+
+    Como resolver: `apt-get install g++` ([ubuntuforums](http://ubuntuforums.org/showthread.php?t=345201))
+
 
 ### Arch Linux ###

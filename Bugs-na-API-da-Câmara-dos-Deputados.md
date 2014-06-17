@@ -2,7 +2,7 @@
 
 ### Possíveis Problemas
 
-1. Endpoints confusos
+**1. Endpoints confusos:**
 
 Os endpoints estão confusos tanto nos nomes quanto nos sub-items. Ex: 
 

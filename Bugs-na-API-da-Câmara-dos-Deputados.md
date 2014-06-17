@@ -12,9 +12,14 @@ Os endpoints estão confusos tanto nos nomes quanto nos sub-items. Ex:
 É uma boa prática utilizar-se do modelo REST[1]. Ela usa 4 métodos para representar as ações:
 GET, POST, PUT and DELETE. Então neste caso, o usuario pode fazer GET em um endpoint de lista, ou endpoint específico:
 
-    GET http://api.example.com/v1/deputados/   # Retornaria a lista de deputados;
-    GET http://api.example.com/v1/deputados/1/ # Retornaria os detalhes do deputado 1.
+    # Retornaria a lista de deputados;
+    GET http://api.example.com/v1/deputados/
+   
+    # Retornaria os detalhes do deputado 1.
+    GET http://api.example.com/v1/deputados/1/ 
 
-Outro exemplo é ObterProposicaoPorID que poderia ser: http://api.example.com/v1/proposicoes/23232/
+Outro exemplo é ObterProposicaoPorID que poderia ser:
+
+    GET http://api.example.com/v1/proposicoes/23232/
 
 ### Sugestões

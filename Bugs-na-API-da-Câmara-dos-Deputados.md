@@ -48,4 +48,11 @@ Exemplos:
 * idOrgao = 4 (MESA - Mesa Diretora da Câmara dos Deputados)
 * idOrgao = 180 (Plenário)
 
+**4. Parametros opcionais sendo exigidos.**
+
+Para listar proposicoes por exemplo (ListarProposicoes) a documentação fala que varios campos são opcionais na consulta. Mas infelizmente para realizar a consulta temos que passar todos os campos, mesmo que em branco.
+
+**5. Lista de mandatos incompleta**
+
+A lista de mandatos (exercícios) do parlamentar não está completa. Apenas mostra os últimos exercícios.
 ### Sugestões

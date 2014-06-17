@@ -1,8 +1,8 @@
 #### Esta página servirá como agregador de problemas e dificuldades com a API da Câmara dos Deputados
 
-### Possíveis Problemas
+## Possíveis Problemas
 
-**1. Endpoints confusos:**
+### 1. Endpoints confusos:
 
 Os endpoints estão confusos tanto nos nomes quanto nos sub-items. Ex: 
 
@@ -22,7 +22,7 @@ Outro exemplo é ObterProposicaoPorID que poderia ser:
 
     GET http://api.example.com/v1/proposicoes/23232/
 
-**2. Estruturas diferentes:**
+### 2. Estruturas diferentes:
 
 Algumas estruturas são exibidas diferentes dependendo se é endpoint de lista ou de detalhe. 
 
@@ -30,7 +30,7 @@ Exemplos:
 
 * Na lista de deputados (ObterDeputados), gabinete, anexo e fone são itens separados. Já nos detalhes do deputado (ObterDetalhesDeputado), estão dentro da estrutura "gabinete".
 
-**3. Sub-items sem referencia.**
+### 3. Sub-items sem referencia.
 
 Sempre que possível, as referências devem ser amarradas por campo de chave identificadora.
 
@@ -39,7 +39,7 @@ Exemplos:
 * ObterDeputados, lista comissoes, mas não mostra o id da comissao.
 * ObterLideresBancadas, cada lider e vice lider não possui o ide_parlamentar.
 
-**4. Orgaos faltando ou referencias sem bater.**
+### 4. Orgaos faltando ou referencias sem bater.
 
 Durante varias consultas alguns códigos de "orgao" não estão na lista de orgaos (ObterOrgaos).
 
@@ -48,11 +48,37 @@ Exemplos:
 * idOrgao = 4 (MESA - Mesa Diretora da Câmara dos Deputados)
 * idOrgao = 180 (Plenário)
 
-**4. Parametros opcionais sendo exigidos.**
+### 4. Parametros opcionais sendo exigidos.
 
 Para listar proposicoes por exemplo (ListarProposicoes) a documentação fala que varios campos são opcionais na consulta. Mas infelizmente para realizar a consulta temos que passar todos os campos, mesmo que em branco.
 
-**5. Lista de mandatos incompleta**
+### 5. Lista de mandatos incompleta
 
 A lista de mandatos (exercícios) do parlamentar não está completa. Apenas mostra os últimos exercícios.
-### Sugestões
+
+## Sugestões
+
+### 1. Versionamento
+
+Versionamento é importante para não quebrar futuros códigos. A API não possui em seus endpoints a versão da API. É uma boa prática utilizar endpoints com versão explicita.
+
+Exemplo:
+
+    http://api.example.com/v1/things/foo/
+
+### 2. Paginação
+
+Outra boa prática, inclusive para ajudar em rápidas requisições, é possuir um cabeçalho de paginação. Listas grandes podem demorar muito e congestionar o servidor.
+
+
+Exemplo (em .json, mas poderia ser xml):
+
+    "meta": {
+        "limit": 500,
+        "next": /api/v1/proposicoes/,
+        "offset": 0,
+        "previous": null,
+        "total_count": 4000
+    },  
+
+No exemplo acima, o desenvolvedor por fazer a listagem de todas mas apenas 500 são retornadas por vez.

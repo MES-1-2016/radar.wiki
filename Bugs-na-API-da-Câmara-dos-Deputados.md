@@ -39,5 +39,13 @@ Exemplos:
 * ObterDeputados, lista comissoes, mas não mostra o id da comissao.
 * ObterLideresBancadas, cada lider e vice lider não possui o ide_parlamentar.
 
+**4. Orgaos faltando ou referencias sem bater.**
+
+Durante varias consultas alguns códigos de "orgao" não estão na lista de orgaos (ObterOrgaos).
+
+Exemplos:
+
+* idOrgao = 4 (MESA - Mesa Diretora da Câmara dos Deputados)
+* idOrgao = 180 (Plenário)
 
 ### Sugestões

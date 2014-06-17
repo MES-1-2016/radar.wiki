@@ -22,4 +22,22 @@ Outro exemplo é ObterProposicaoPorID que poderia ser:
 
     GET http://api.example.com/v1/proposicoes/23232/
 
+**2. Estruturas diferentes:**
+
+Algumas estruturas são exibidas diferentes dependendo se é endpoint de lista ou de detalhe. 
+
+Exemplos:
+
+* Na lista de deputados (ObterDeputados), gabinete, anexo e fone são itens separados. Já nos detalhes do deputado (ObterDetalhesDeputado), estão dentro da estrutura "gabinete".
+
+**3. Sub-items sem referencia.**
+
+Sempre que possível, as referências devem ser amarradas por campo de chave identificadora.
+
+Exemplos:
+
+* ObterDeputados, lista comissoes, mas não mostra o id da comissao.
+* ObterLideresBancadas, cada lider e vice lider não possui o ide_parlamentar.
+
+
 ### Sugestões

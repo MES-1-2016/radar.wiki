@@ -82,3 +82,7 @@ Exemplo (em .json, mas poderia ser xml):
     },  
 
 No exemplo acima, o desenvolvedor por fazer a listagem de todas mas apenas 500 são retornadas por vez.
+
+### 3. ID única por votação
+
+Cada votação poderia ter um ID único que a identificasse, isso facilitaria o trabalho de referenciar as votações em si. Hoje não há um campo essencialmente diferenciador entre duas votações de uma mesma proposição que "ocorram" (ou sejam registradas) num mesmo dia/horário.

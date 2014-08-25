@@ -64,6 +64,11 @@ Por exemplo, em http://www.camara.gov.br/SitCamaraWS/Proposicoes.asmx/ObterVotac
 <Deputado Nome="Hamilton Casara" ideCadastro="" Partido="PSB " UF="RO" Voto="Não "/>
 ```
 
+### 7. ObterDetalhesDeputado retorna código 500, independente se a requisição teve sucesso ou não
+
+Seguindo o padrão REST e HTTP, ele deveria retornar 200 para uma requisição com sucesso (como [esta](http://www.camara.gov.br/SitCamaraWS/Deputados.asmx/ObterDetalhesDeputado?ideCadastro=141428&numLegislatura=)), e 404 caso não encontrada (como [esta](http://www.camara.gov.br/SitCamaraWS/Deputados.asmx/ObterDetalhesDeputado?ideCadastro=1&numLegislatura=)).
+## Sugestões
+
 ### 1. Versionamento
 
 Versionamento é importante para não quebrar futuros códigos. A API não possui em seus endpoints a versão da API. É uma boa prática utilizar endpoints com versão explicita.

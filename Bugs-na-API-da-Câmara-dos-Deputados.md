@@ -56,7 +56,13 @@ Para listar proposicoes por exemplo (ListarProposicoes) a documentação fala qu
 
 A lista de mandatos (exercícios) do parlamentar não está completa. Apenas mostra os últimos exercícios.
 
-## Sugestões
+### 6. Deputado Hamilton Casara não possui ideCadastro em ObterVotacaoProposicao
+
+Por exemplo, em http://www.camara.gov.br/SitCamaraWS/Proposicoes.asmx/ObterVotacaoProposicao?tipo=MPV&numero=198&ano=2004:
+
+```xml
+<Deputado Nome="Hamilton Casara" ideCadastro="" Partido="PSB " UF="RO" Voto="Não "/>
+```
 
 ### 1. Versionamento
 

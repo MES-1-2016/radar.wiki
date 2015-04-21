@@ -1,1 +1,0 @@
-Criar um cadastro **{partido, período} => quantidade de cargos executivos**, onde um cargo executivo é uma secretaria ou ministério dependendo da esfera da casa sob análise. Com esse mapa, podemos dar algum tipo de destaque aos partidos com mais cargos executivos no gráfico do PCA. A ideia é evidenciar a relação "troca de apoio legislativo por cargos executivos".

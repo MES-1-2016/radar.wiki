@@ -26,4 +26,4 @@ Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar i
 
 ## Finanças
 
-* [Extrato](wiki/extrato)
+* [Extrato](wiki/Extrato-Financeiro)

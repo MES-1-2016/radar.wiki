@@ -18,6 +18,8 @@ Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar i
 
 * [Usando o plugin do Eclipse (PyDev)](wiki/pydev).
 * [Acessando recursos](wiki/acessando-recursos)
+* [Bugs na API da Câmara dos Deputados](wiki/Bugs-na-API-da-Câmara-dos-Deputados)
+* [Problemas na instalação](wiki/Problemas-na-instalação)
 
 ## Ponteiros
 

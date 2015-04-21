@@ -1,18 +1,10 @@
 Bem vindo ao Radar Parlamentar.
 
-## Funcionalidades
+## Backlog de Funcionalidades
 
-[Backlog de funcionalidades](wiki/Backlog-de-funcionalidades) (em alto nível):
+O [backlog de funcionalidades](wiki/Backlog-de-funcionalidades) descreve em alto nível funcionalidades desejadas para o Radar. A implementação de uma funcionalidade pode exigir diversas tarefas.
 
-* [Relação das proximidades entre partidos com cargos no executivo](wiki/cargos-executivos).
-* [Informações extras no gráfico](wiki/info-extras) (ex: gênero etc).
-* [Filtros temáticos](wiki/filtros-tematicos)
-* [Blog de análises ad hoc](wiki/blog).
-* [Descobrir minha semelhança com os partidos](wiki/minha-semelhanca). 
-* [Importação automática de novas votações](wiki/importacao-automatica-novas-votacoes)
-* [Orientação do governo na votação](wiki/orientacao-governo)
-
-Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues aqui no github. Uma issue deve ser uma tarefa fazível em poucos dias e que corresponda a poucos commits.
+Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues (tarefas) aqui no github. Uma issue deve ser uma tarefa fazível em poucos dias e que corresponda a poucos commits.
 
 ## Aprendizados
 

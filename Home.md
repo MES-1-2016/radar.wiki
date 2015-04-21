@@ -23,3 +23,7 @@ Obs: Para cada uma das funcionalidade desejadas listadas acima, devem-se criar i
 
 * [os.path.join()](http://docs.python.org/2/library/os.path.html#os.path.join)
 * [Tudo Sobre Pythone Unicode](http://www.python.org.br/wiki/TudoSobrePythoneUnicode)
+
+## Finanças
+
+* [Extrato](wiki/extrato)

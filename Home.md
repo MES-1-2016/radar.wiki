@@ -2,7 +2,7 @@ Bem vindo ao Radar Parlamentar.
 
 ## Funcionalidades
 
-Backlog de funcionalidades (em alto nível):
+[Backlog de funcionalidades](wiki/Backlog-de-funcionalidades) (em alto nível):
 
 * [Relação das proximidades entre partidos com cargos no executivo](wiki/cargos-executivos).
 * [Informações extras no gráfico](wiki/info-extras) (ex: gênero etc).

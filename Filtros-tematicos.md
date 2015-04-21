@@ -1,3 +1,0 @@
-A ideia é que o usuário possa escolher um tema para as votações analisadas. Assim, se o usuário escolher "educação", o Radar tentará filtrar as proposições relacionadas com os temas. Pra isso é preciso fazer um mapa tema => lista de palavras chaves e/ou se aplicar alguma técnicas de processamento de linguagem natural mais aprimorada.
-
-Obs: uma versão simples já foi implementada, mas estamos trabalhando para substituir o mecanismo de busca pelo Elastic Search, para nossas buscas ficarem melhores.

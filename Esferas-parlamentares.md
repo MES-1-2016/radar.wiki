@@ -1,1 +1,0 @@
-Em vez de mostrar o gráfico PCA com as esferas dos partidos, mostrar um monte de esferas pequenas em que cada ponto é um parlamentar. Nesse caso é importante ter a opção de acompanhar determinado parlamentar de interesse.

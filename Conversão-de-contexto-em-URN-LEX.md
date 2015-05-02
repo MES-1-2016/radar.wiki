@@ -80,14 +80,14 @@ que gera os dados abaixo,
 ```sql
  INSERT INTO modelagem_prefixoLexml (chave_radar,prefixolex) VALUES
   ('FEDERAL:Câmara dos Deputados:PDC', 'br:camara.deputados:projeto.decreto.legislativo;pdc'),
-  ('FEDERAL:Câmara dos Deputados:PDC', 'br:camara.deputados:projeto.resolucao;pdc'),
+  -- ('FEDERAL:Câmara dos Deputados:PDC', 'br:camara.deputados:projeto.resolucao;pdc'),
   ('FEDERAL:Câmara dos Deputados:PEC', 'br:camara.deputados:proposta.emenda.constituicao;pec'),
   ('FEDERAL:Câmara dos Deputados:PL', 'br:camara.deputados:projeto.lei;pl'),
   ('FEDERAL:Câmara dos Deputados:PLP', 'br:camara.deputados:projeto.lei.complementar;plp'),
   ('FEDERAL:Senado:PDS', 'br:senado.federal:projeto.decreto.legislativo;pds'),
   ('FEDERAL:Senado:PEC', 'br:senado.federal:proposta.emenda.constituicao;pec'),
   ('FEDERAL:Senado:PLC', 'br:senado.federal:projeto.lei;plc'),
-  ('FEDERAL:Senado:PLC', 'br:senado.federal:projeto.lei;pln'),  
+  --('FEDERAL:Senado:PLC', 'br:senado.federal:projeto.lei;pln'),  
   ('FEDERAL:Senado:PLS', 'br:senado.federal:projeto.lei;pls'),
   ('FEDERAL:Senado:PRS', 'br:senado.federal:projeto.resolucao;prs'),
   ('FEDERAL:Senado:SCD', 'br:senado.federal:substitutivo.camara.deputados.projeto.lei.senado;scd');

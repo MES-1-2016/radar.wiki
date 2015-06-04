@@ -17,6 +17,7 @@ Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues
 
 * [os.path.join()](http://docs.python.org/2/library/os.path.html#os.path.join)
 * [Tudo Sobre Pythone Unicode](http://www.python.org.br/wiki/TudoSobrePythoneUnicode)
+* [Otimizando consultas ao banco no Django](http://pythonclub.com.br/django-introducao-queries.html)
 
 ## Finanças
 

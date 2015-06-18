@@ -1,5 +1,9 @@
 Bem vindo ao Radar Parlamentar.
 
+## Roadmap
+
+O (wiki/roadmap) contém os próximos passos do projeto. São as funcionalidade que consideramos mais urgentes ou já encaminhadas no momento.
+
 ## Backlog de Funcionalidades
 
 O [backlog de funcionalidades](wiki/Backlog-de-funcionalidades) descreve em alto nível funcionalidades desejadas para o Radar. A implementação de uma funcionalidade pode exigir diversas tarefas.

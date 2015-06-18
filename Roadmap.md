@@ -3,8 +3,8 @@ Possíveis próximos passos do Radar
 #### Melhoria do filtro temático
 Uso do Elastic Search
 
-#### Análise estática do código periódica
-Relatório de cobertura de testes
+#### Análise estática do código 
+Relatório de cobertura de testes a cada entrega
 
 #### Estudo acadêmico
 Comparação com outros algoritmos

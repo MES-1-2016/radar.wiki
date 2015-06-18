@@ -1,4 +1,4 @@
-Possíveis próximos passos do Radar
+Próximos passos do Radar
 
 #### Automação das importações
 Importar novos dados da câmara dos deputados periodicamente.

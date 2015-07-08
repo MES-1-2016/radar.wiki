@@ -1,3 +1,6 @@
+## Espaço de trabalho informativo
+
+O README do Radar já contém dois "distintivos": status da build e índice de cobertura de código (experimental esse segundo). Esse modelo de "distintivos" do github parece ser interessante para criar um "espaço de trabalho informativo" [XP] no README do projeto. Talvez com essa tecnologia a gente possa mostrar outras coisas, como quantidades de curtidas no Facebook, visitas ao site, etc.
 
 ## Cargos executivos
 

@@ -57,6 +57,12 @@ Bem, ainda temos que aprimorar a idéia e pensar como implementar.
 
 Funcionalidade sugerida por bamorim, aluno de Engenharia Eletrônica e de Computação da UFRJ.
 
+Uma abordagem interessante é a de integração com outras plataformas, que já coletam dados de preferências de votações dos interneutas. Esses sites poderiam fazer uma requisição pro Radar com os votos do cidadão, e daí o Radar o mostraria no gráfico. Potencials parceiros:
+
+* http://qmrepresenta.com.br/
+* vote na web
+* politic me
+
 ## Importação automática de novas votações
 
 ## Orientação do governo na votação

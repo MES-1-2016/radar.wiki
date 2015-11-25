@@ -26,3 +26,7 @@ Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues
 ## Finanças
 
 * [Extrato Financeiro](wiki/Extrato-Financeiro)
+
+## Contatos
+
+* [Contatos](wiki/Contatos)

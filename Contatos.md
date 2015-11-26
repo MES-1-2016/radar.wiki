@@ -9,3 +9,10 @@
 * Marco Antonio Motta de Souza
 
 ## Câmara Municipal de São Paulo
+
+* Myashiro
+
+## Vote na Web
+
+* Priscila Cortat
+* Fernando Barreto

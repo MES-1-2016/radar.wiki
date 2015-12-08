@@ -10,7 +10,7 @@
 
 ## Câmara Municipal de São Paulo
 
-* Myashiro
+* Eduardo Myashiro
 
 ## Vote na Web
 

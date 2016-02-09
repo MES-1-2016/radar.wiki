@@ -1,3 +1,9 @@
+## Visualizar posicionamento de parlamentares/partidos sobre UMA só proposição
+
+O objetivo é que o usuário possa entender as diferenças de comportamento entre parlamentares/partidos nas votações de uma dada proposição. Isso seria legal pra toda vez que rolasse um assunto polêmica votado em plenário, lançar uma divulgação pra galera ver aquela proposição no Radar.
+
+Detalhes em #331.
+
 ## Espaço de trabalho informativo
 
 O README do Radar já contém dois "distintivos": status da build e índice de cobertura de código (experimental esse segundo). Esse modelo de "distintivos" do github parece ser interessante para criar um "espaço de trabalho informativo" [XP] no README do projeto. Talvez com essa tecnologia a gente possa mostrar outras coisas, como quantidades de curtidas no Facebook, visitas ao site, etc.

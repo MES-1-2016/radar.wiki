@@ -5,7 +5,7 @@ Here are some ideas for Google Summer of Code. But remember we are open to new i
 
 Some possible new features:
 
-* Wouldn't be cool to see yourself in the Radar plot to check your distance to elected parlamentary? 
+* Wouldn't be cool to see yourself in the Radar plot to check your distance to elected lawmakers? 
 * And if we could check some specific roll call to understand how our representatives acted in some specific matter?
 * Making easy to track wanted lawmakers on Radar plot.
 

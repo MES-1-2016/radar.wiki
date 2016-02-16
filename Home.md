@@ -10,7 +10,7 @@ O [backlog de funcionalidades](wiki/Backlog-de-funcionalidades) descreve em alto
 
 Para cada uma das funcionalidade desejadas listadas acima, devem-se criar issues (tarefas) aqui no github. Uma issue deve ser uma tarefa fazível em poucos dias e que corresponda a poucos commits.
 
-Here we have a version focused on Google Summer of Code program: [ideas list](wiki/GSoC-ideas-list)
+Here we have a version focused on Google Summer of Code program: the [ideas list](wiki/GSoC-ideas-list).
 
 ## Aprendizados
 

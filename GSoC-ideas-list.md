@@ -6,10 +6,14 @@ Here are some ideas for Google Summer of Code. But remember we are open to new i
 Some possible new features:
 
 * Wouldn't be cool to see yourself in the Radar plot to check your distance to elected lawmakers? 
-* And if we could check some specific roll call to understand how our representatives acted in some specific matter?
-* Making easy to track wanted lawmakers on Radar plot.
+* And if we could check some specific roll call to understand how our representatives acted in some very important matter?
+* Making easy to track lawmakers on Radar plot.
 
 ### Internationalization
+
+Implementing a translation framework, so we could engage the community on translating the website to English, making our analysis accessible world wide. 
+
+Another path is to include analysis from houses of other places of the world.
 
 ### Mobile
 

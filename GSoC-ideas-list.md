@@ -8,6 +8,7 @@ Some possible new features:
 * Wouldn't be cool to see yourself in the Radar plot to check your distance to elected lawmakers? 
 * And if we could check some specific roll call to understand how our representatives acted in some very important matter?
 * Making easy to track lawmakers on Radar plot.
+* Showing more info on the plot, such as the executive chef (e.g. Republic President) in the given period.
 
 ### Internationalization
 
@@ -24,10 +25,11 @@ Assuring a mobile-friendly website.
 * Integration with LeXML Brasil or other projects.
 * Implementing "see yourself on the Radar plot" by integrating with other already existing platform that poses the voting questions to the user.
 * Going social: for example, implement the ability to share one particular analysis so your personal can comments about it, which could trigger healthy political discussions.
+* More integration between our application website and our blog: e.g. highlighting last blog post on application website.
 
 ### Interface improvement
 
-We feel that our interface could be made more intuitive. Improvements on design and usability could be done. It would be nice to make the website more visually appealing :)
+We feel that our interface could be made more intuitive. Improvements on design and usability could be done. It would be nice to make the website more visually appealing :) Moreover, user perceived performance issues can be also tackled.
 
 ### Production automation improvement
 

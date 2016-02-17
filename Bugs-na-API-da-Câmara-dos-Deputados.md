@@ -1,5 +1,9 @@
 #### Esta página servirá como agregador de problemas e dificuldades com a API da Câmara dos Deputados
 
+## Issuelist Câmara dos Deputados
+
+Criado em 17/02/2016 pelo LabHacker da própria Câmara: https://github.com/labhackercd/dados-abertos/issues
+
 ## Possíveis Problemas
 
 ### 1. Endpoints confusos:

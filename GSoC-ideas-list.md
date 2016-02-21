@@ -35,9 +35,11 @@ We feel that our interface could be made more intuitive. Improvements on design 
 
 We have already a nice investment on automated deployment and DevOps stuff, such as Chef recipes and Jenkins jobs. But adjusts are still necessary.
 
-### Updating frameworks
+### Updating technology
 
 We are still on Django v1.4.5, which is no longer supported.
+
+Migrating from Python 2 to Python 3 would be awesome too!
 
 ### Public api
 

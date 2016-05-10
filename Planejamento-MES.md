@@ -18,8 +18,8 @@ Issue #4: [Análise avançada](https://github.com/MES-1-2016/radar/issues/4)<br>
 [Merge Request](https://github.com/radar-parlamentar/radar/pull/343)<br>
 Responsáveis: [Jonathan Rufino](https://github.com/JonathanRufino), [Marco William](https://github.com/marcowilliam)<br><br>
 
-Issue #8: [Adicionar em Radar na Mídia](https://github.com/MES-1-2016/radar/issues/8)
-[Merge Request](https://github.com/radar-parlamentar/radar/pull/341)
+Issue #8: [Adicionar em Radar na Mídia](https://github.com/MES-1-2016/radar/issues/8)<br>
+[Merge Request](https://github.com/radar-parlamentar/radar/pull/341)<br>
 Responsáveis: [Jonathan Rufino](https://github.com/JonathanRufino), [Marco William](https://github.com/marcowilliam)<br><br>
 
 Issue #12: [Erro ortográfico no gráfico de Análise Temática por Gênero](https://github.com/MES-1-2016/radar/issues/12)<br>

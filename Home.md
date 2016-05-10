@@ -10,7 +10,3 @@ Este repositório é um fork do projeto do [Radar Parlamentar](https://github.co
 * Luis Henrique
 * Edson Gomes
 * João Guilherme Araruna
-
-## Planejamento das Sprints
-
-* [Planejamento MES](wiki/Planejamento-MES)

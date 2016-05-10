@@ -1,5 +1,6 @@
 #[Sprint #1](https://github.com/MES-1-2016/radar/milestones/Sprint%201)<br><br>
 
+###Finalizadas:<br><br>
 Issue #1: [Realizar importação dos dados para ambiente de desenvolvimento](https://github.com/MES-1-2016/radar/issues/1)<br>
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/340) *Não aceito pois já existia um solução para o problema<br>
 Responsáveis: Todos<br><br>
@@ -12,7 +13,11 @@ Issue #3: [Agradecimentos](https://github.com/MES-1-2016/radar/issues/3)<br>
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/342)<br>
 Responsáveis: [Jonathan Rufino](https://github.com/JonathanRufino), [Marco William](https://github.com/marcowilliam), [João Araruna](https://github.com/jgararuna)<br><br>
 
+###Não Finalizadas:<br><br>
+
 #[Sprint #2](https://github.com/MES-1-2016/radar/milestones/Sprint%202)<br><br>
+
+###Finalizadas:<br><br>
 
 Issue #4: [Análise avançada](https://github.com/MES-1-2016/radar/issues/4)<br>
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/343)<br>
@@ -26,7 +31,11 @@ Issue #12: [Erro ortográfico no gráfico de Análise Temática por Gênero](htt
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/347)<br>
 Responsáveis: [Luis Henrique](https://github.com/luishng)<br><br>
 
+###Não Finalizadas:<br><br>
+
 #[Sprint #3](https://github.com/MES-1-2016/radar/milestones/Sprint%203)<br><br>
+
+###Finalizadas:<br><br>
 
 Issue #14: [Breadcrumbs com erros de hiperlink e ortografia](https://github.com/MES-1-2016/radar/issues/14)<br>
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/349)<br>
@@ -36,3 +45,5 @@ Issue #5: [Mostrar chefe do executivo](https://github.com/MES-1-2016/radar/issue
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/351)<br>
 Responsáveis: [Marco William](https://github.com/marcowilliam), [Eduardo Moreira](https://github.com/EduardoMoreira)<br>
 Observações: Issue foi reaberta para melhoria e será implementada na sprint #4<br><br>
+
+###Não Finalizadas:<br><br>

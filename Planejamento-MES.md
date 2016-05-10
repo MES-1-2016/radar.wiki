@@ -25,3 +25,13 @@ Responsáveis: [Jonathan Rufino](https://github.com/JonathanRufino), [Marco Will
 Issue #12: [Erro ortográfico no gráfico de Análise Temática por Gênero](https://github.com/MES-1-2016/radar/issues/12)<br>
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/347)<br>
 Responsáveis: [Luis Henrique](https://github.com/luishng)<br><br>
+
+#[Sprint #3]()<br><br>
+
+Issue #14: [Breadcrumbs com erros de hiperlink e ortografia](https://github.com/MES-1-2016/radar/issues/14)<br>
+[Pull Request](https://github.com/radar-parlamentar/radar/pull/349)<br>
+Responsáveis: [João Araruna](https://github.com/jgararuna), [Eduardo Moreira](https://github.com/EduardoMoreira)<br><br>
+
+Issue #5: [Mostrar chefe do executivo](https://github.com/MES-1-2016/radar/issues/5)<br>
+[Pull Request](https://github.com/radar-parlamentar/radar/pull/351)<br>
+Responsáveis: [Marco William](https://github.com/marcowilliam), [Eduardo Moreira](https://github.com/EduardoMoreira)<br><br>

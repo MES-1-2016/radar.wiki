@@ -15,6 +15,8 @@ Responsáveis: [Jonathan Rufino](https://github.com/JonathanRufino), [Marco Will
 
 ####Não Finalizadas:<br>
 
+Nenhuma.<br><br>
+
 #[Sprint #2](https://github.com/MES-1-2016/radar/milestones/Sprint%202) 05/04 - 21/04<br><br>
 
 ####Finalizadas:<br>

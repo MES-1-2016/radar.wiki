@@ -42,7 +42,7 @@ Observações: Não iniciada e passada como dívida técnica para a sprint #3<br
 
 Issue #7: [Aumentar cobertura de testes unitários](https://github.com/MES-1-2016/radar/issues/7)<br>
 Responsáveis: [Marco William](https://github.com/marcowilliam), [Eduardo Moreira](https://github.com/EduardoMoreira)<br>
-Observações: Iniciada e passada como dívida técnica para a sprint #3<br><br>
+Observações: Iniciada porém não finalizada. Passada como dívida técnica para a sprint #3<br><br>
 
 #[Sprint #3](https://github.com/MES-1-2016/radar/milestones/Sprint%203)<br><br>
 
@@ -63,3 +63,12 @@ Responsáveis:
 
 
 ####Não Finalizadas:<br>
+
+Issue #7: [Aumentar cobertura de testes unitários](https://github.com/MES-1-2016/radar/issues/7)<br>
+Observações: Não iniciada e passada como dívida técnica para a sprint #4<br><br>
+
+Issue #10: [Definir período analisado](https://github.com/MES-1-2016/radar/issues/10)<br>
+
+Observações: Não iniciada e sem previsão para ser implementada<br><br>
+
+Issue #13: [Encontrar parlamentar no gráfico PCA](https://github.com/MES-1-2016/radar/issues/13)<br>

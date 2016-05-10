@@ -8,7 +8,7 @@ Responsáveis: [João Araruna](https://github.com/jgararuna), [Eduardo Moreira](
 
 Issue #5: [Mostrar chefe do executivo](https://github.com/MES-1-2016/radar/issues/5)<br>
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/351)<br>
-Responsáveis: [Marco William](https://github.com/marcowilliam), [Eduardo Moreira](https://github.com/EduardoMoreira), [João Araruna](https://github.com/jgararuna)<br>
+Responsáveis: [Marco William](https://github.com/marcowilliam), [Eduardo Moreira](https://github.com/EduardoMoreira)<br>
 
 Issue #6: [Padronizar código com base nos padrões do Flake8](https://github.com/MES-1-2016/radar/issues/6)<br>
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/350)<br>

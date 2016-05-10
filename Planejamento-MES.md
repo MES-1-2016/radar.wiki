@@ -2,7 +2,7 @@
 
 Issue #1: [Realizar importação dos dados para ambiente de desenvolvimento](https://github.com/MES-1-2016/radar/issues/1)<br>
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/340) *Não aceito pois já existia um solução para o problema<br>
-Responsáveis: <br><br>
+Responsáveis: Todos<br><br>
 
 Issue #2: [Criar testes de unidade para análise com uma votação](https://github.com/MES-1-2016/radar/issues/2)<br>
 [Pull request](https://github.com/radar-parlamentar/radar/pull/344)<br>
@@ -17,3 +17,11 @@ Responsáveis: [Jonathan Rufino](https://github.com/JonathanRufino), [Marco Will
 Issue #4: [Análise avançada](https://github.com/MES-1-2016/radar/issues/4)<br>
 [Merge Request](https://github.com/radar-parlamentar/radar/pull/343)<br>
 Responsáveis: [Jonathan Rufino](https://github.com/JonathanRufino), [Marco William](https://github.com/marcowilliam)<br><br>
+
+Issue #8: [Adicionar em Radar na Mídia](https://github.com/MES-1-2016/radar/issues/8)
+[Merge Request](https://github.com/radar-parlamentar/radar/pull/341)
+Responsáveis: [Jonathan Rufino](https://github.com/JonathanRufino), [Marco William](https://github.com/marcowilliam)<br><br>
+
+Issue #12: [Erro ortográfico no gráfico de Análise Temática por Gênero](https://github.com/MES-1-2016/radar/issues/12)<br>
+[Merge Request](https://github.com/radar-parlamentar/radar/pull/347)<br>
+Responsáveis: [Luis Henrique](https://github.com/luishng)<br><br>

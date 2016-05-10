@@ -2,7 +2,7 @@
 
 ####Em andamento:<br>
 Issue #17: [Melhorias chefe do executivo](https://github.com/MES-1-2016/radar/issues/17)<br>
-Responsáveis:[Jonathan Rufino](https://github.com/JonathanRufino), [Marco William](https://github.com/marcowilliam)<br>
+Responsáveis: [Jonathan Rufino](https://github.com/JonathanRufino), [Marco William](https://github.com/marcowilliam)<br>
 
 Issue #15: [Visibilidade dos parlamentares expandidos](https://github.com/MES-1-2016/radar/issues/15)<br>
 Responsáveis: [Edson Gomes](https://github.com/edinhogomes), [Eduardo Moreira](https://github.com/EduardoMoreira)<br>

@@ -31,6 +31,10 @@ Issue #12: [Erro ortográfico no gráfico de Análise Temática por Gênero](htt
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/347)<br>
 Responsáveis: [Luis Henrique](https://github.com/luishng)<br><br>
 
+Issue #4: [Análise avançada (Melhoria)](https://github.com/MES-1-2016/radar/issues/4)<br>
+[Pull Request](https://github.com/radar-parlamentar/radar/pull/346)<br>
+Responsáveis: [Marco William](https://github.com/marcowilliam), [Luis Henrique](https://github.com/luishng), [Eduardo Moreira](https://github.com/EduardoMoreira)<br><br>
+
 ####Não Finalizadas:<br>
 
 #[Sprint #3](https://github.com/MES-1-2016/radar/milestones/Sprint%203)<br><br>
@@ -47,3 +51,4 @@ Responsáveis: [Marco William](https://github.com/marcowilliam), [Eduardo Moreir
 Observações: Issue foi reaberta para melhoria e será implementada na sprint #4<br><br>
 
 ####Não Finalizadas:<br>
+

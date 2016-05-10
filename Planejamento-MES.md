@@ -1,6 +1,6 @@
 #[Sprint #1](https://github.com/MES-1-2016/radar/milestones/Sprint%201)<br><br>
 
-###Finalizadas:<br>
+####Finalizadas:<br>
 Issue #1: [Realizar importação dos dados para ambiente de desenvolvimento](https://github.com/MES-1-2016/radar/issues/1)<br>
 [Pull Request](https://github.com/radar-parlamentar/radar/pull/340) *Não aceito pois já existia um solução para o problema<br>
 Responsáveis: Todos<br><br>

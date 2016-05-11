@@ -4,9 +4,9 @@ Este repositório é um fork do projeto do [Radar Parlamentar](https://github.co
 
 ## Equipe
 
-* Eduardo Moreira
-* Marco William
-* Jonathan Rufino
-* Luis Henrique
-* Edson Gomes
-* João Guilherme Araruna
+* [Eduardo Moreira](https://github.com/EduardoMoreira)
+* [Marco William](https://github.com/marcowilliam)
+* [Jonathan Rufino](https://github.com/JonathanRufino)
+* [Luis Henrique](https://github.com/luishng)
+* [Edson Gomes](https://github.com/edinhogomes)
+* [João Araruna](https://github.com/jgararuna)

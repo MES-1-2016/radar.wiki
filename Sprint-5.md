@@ -8,11 +8,15 @@ Responsáveis: [Emilie Morais](https://github.com/Emiliemorais), [Marco William]
 Issue #10: [Definir período analisado](https://github.com/MES-1-2016/radar/issues/10)<br>
 Responsável:[Luis Henrique](https://github.com/luishng) <br>
 
-Issue #18: [Análise Temática dos partidos por gênero](https://github.com/MES-1-2016/radar/issues/21)<br>
+Issue #21: [Análise Temática dos partidos por gênero](https://github.com/MES-1-2016/radar/issues/21)<br>
 Responsável:[Jonathan Rufino](https://github.com/JonathanRufino)
 
 Issue #19: [Blog Radar](https://github.com/MES-1-2016/radar/issues/19)<br>
 Responsável:[João Araruna](https://github.com/jgararuna)
 
-Issue #20: [Adicionar escolha de casa legislativa na TagCloud](https://github.com/radar-parlamentar/radar/issues/315)<br>
-Responsável:[Edson Gomes](https://github.com/edinhogomes)
+Issue #20: [Adicionar escolha de casa legislativa na TagCloud](https://github.com/MES-1-2016/radar/issues/20)<br>
+Responsável:[Edson Gomes](https://github.com/edinhogomes)<br><br>
+
+###Backlog:<br>
+
+Issue #18: [Sugestão: Spaceless e PageSpeed](https://github.com/MES-1-2016/radar/issues/18)<br>

@@ -5,7 +5,7 @@
 Issue #17: [Melhorias chefe do executivo](https://github.com/MES-1-2016/radar/issues/17)<br>
 Responsáveis: [Emilie Morais](https://github.com/Emiliemorais), [Marco William](https://github.com/marcowilliam)<br>
 
-Issue #10: [Definir período analisado](https://github.com/MES-1-2016/radar/issues/10)<br>
+Issue #18: [Sugestão: Spaceless e PageSpeed](https://github.com/MES-1-2016/radar/issues/18)<br>
 Responsável:[Luis Henrique](https://github.com/luishng) <br>
 
 Issue #21: [Análise Temática dos partidos por gênero](https://github.com/MES-1-2016/radar/issues/21)<br>
@@ -19,4 +19,4 @@ Responsável:[Edson Gomes](https://github.com/edinhogomes)<br><br>
 
 ###Backlog:<br>
 
-Issue #18: [Sugestão: Spaceless e PageSpeed](https://github.com/MES-1-2016/radar/issues/18)<br>
+Issue #10: [Definir período analisado](https://github.com/MES-1-2016/radar/issues/10)<br>

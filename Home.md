@@ -10,3 +10,4 @@ Este repositório é um fork do projeto do [Radar Parlamentar](https://github.co
 * [Luis Henrique](https://github.com/luishng)
 * [Edson Gomes](https://github.com/edinhogomes)
 * [João Araruna](https://github.com/jgararuna)
+* [Emilie Morais](https://github.com/Emiliemorais)

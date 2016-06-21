@@ -20,3 +20,5 @@ Observações: Sendo desenvolvido na branch [tagcloud](https://github.com/MES-1-
 ###Backlog:<br>
 
 Issue #10: [Definir período analisado](https://github.com/MES-1-2016/radar/issues/10)<br>
+
+Issue #07: [Aumentar cobertura de testes unitários](https://github.com/MES-1-2016/radar/issues/7)

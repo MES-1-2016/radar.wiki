@@ -7,12 +7,12 @@ Responsável:[Jonathan Rufino](https://github.com/JonathanRufino)
 Observações: Sendo desenvolvido na branch [x]() e levada como dívida técnica para a sexta sprint.
 
 Issue #19: [Blog Radar](https://github.com/MES-1-2016/radar/issues/19)<br>
-Responsável:[João Araruna](https://github.com/jgararuna)
+Responsável: [João Araruna](https://github.com/jgararuna)
 Observações: Sendo desenvolvido na branch [x]()
 
 Issue #20: [Adicionar escolha de casa legislativa na TagCloud](https://github.com/MES-1-2016/radar/issues/20)<br>
-Responsável:[Edson Gomes](https://github.com/edinhogomes)<br><br>
-Observações: Sendo desenvolvido na branch [tagcloud](https://github.com/MES-1-2016/radar/tree/tagcloud) e será finalizada pelo responsável.
+Responsável:[Edson Gomes](https://github.com/edinhogomes)
+Observações: Sendo desenvolvido na branch [tagcloud](https://github.com/MES-1-2016/radar/tree/tagcloud) e será finalizada pelo responsável.<br><br>
 
 ####Finalizadas:<br>
 

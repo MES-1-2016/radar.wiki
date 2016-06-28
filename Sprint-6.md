@@ -4,10 +4,11 @@
 
 Issue #19: [Blog Radar](https://github.com/MES-1-2016/radar/issues/19)<br>
 Responsáveis: [João Araruna](https://github.com/jgararuna), [Marco William](https://github.com/marcowilliam)<br>
-(Pull Request)[https://github.com/radar-parlamentar/radar/pull/362]<br>
+[Pull Request](https://github.com/radar-parlamentar/radar/pull/362)<br>
 
 Issue #22: [Criação Importador Chefe do Executivo](https://github.com/MES-1-2016/radar/issues/22)<br>
-Responsáveis: [Emilie Morais](https://github.com/Emiliemorais), [Luis Henrique](https://github.com/luishng)<br><br>
+Responsáveis: [Emilie Morais](https://github.com/Emiliemorais), [Luis Henrique](https://github.com/luishng)<br>
+[Pull Request](https://github.com/radar-parlamentar/radar/pull/360)<br><Br>
 
 ####Em andamento:<br>
 

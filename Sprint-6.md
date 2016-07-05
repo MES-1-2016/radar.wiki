@@ -12,7 +12,7 @@ Responsáveis: [Emilie Morais](https://github.com/Emiliemorais), [Luis Henrique]
 
 Issue #20: [Adicionar escolha de casa legislativa na TagCloud](https://github.com/MES-1-2016/radar/issues/20)<br>
 Responsável:[Edson Gomes](https://github.com/edinhogomes)<br>
-[Pull Request](https://github.com/radar-parlamentar/radar/pull/361)<br><br>
+[Pull Request](https://github.com/radar-parlamentar/radar/pull/361)<br>
 
 Issue #07: [Aumentar cobertura de testes unitários](https://github.com/MES-1-2016/radar/issues/7)<br>
 Responsáveis: [João Araruna](https://github.com/jgararuna), [Marco William](https://github.com/marcowilliam), [Emilie Morais](https://github.com/Emiliemorais), [Luis Henrique](https://github.com/luishng)<br>

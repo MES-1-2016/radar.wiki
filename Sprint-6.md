@@ -24,5 +24,7 @@ Issue #21: [Análise Temática dos partidos por gênero](https://github.com/MES-
 Responsáveis:[Jonathan Rufino](https://github.com/JonathanRufino), [Edson Gomes](https://github.com/edinhogomes)<br>
 Observações: Sendo desenvolvido na branch [analise_tematica_genero](https://github.com/MES-1-2016/radar/tree/analise_tematica_genero)<br><br>
 
+###Backlog:<br>
 
+Issue #10: [Definir período analisado](https://github.com/MES-1-2016/radar/issues/10)<br>
 
